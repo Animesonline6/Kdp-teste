@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/iniciar-livro",
+      "schedule": "0 9 * * *"
+    }
+  ]
+}
